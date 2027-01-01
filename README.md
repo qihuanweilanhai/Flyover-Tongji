@@ -1,6 +1,6 @@
 # 飞越同济 · 风从四平路来
 
-**[下载模型](https://github.com/qihuanweilanhai/Flyover-Tongji/releases/tag/v50-models)　·　[横版封面](assets/covers/JB-SW-4x3.jpg?raw=true)　·　[竖版封面](assets/covers/JB-SW-3x4.jpg?raw=true)　·　[32 段分镜](docs/shot-list.md)**
+**[下载 4K60 原片（2.09 GB）](https://github.com/qihuanweilanhai/Flyover-Tongji/releases/download/video-v50/Tongji-V50-4K60.1.mp4)　·　[下载模型](https://github.com/qihuanweilanhai/Flyover-Tongji/releases/tag/v50-models)　·　[横版封面](assets/covers/JB-SW-4x3.jpg?raw=true)　·　[竖版封面](assets/covers/JB-SW-3x4.jpg?raw=true)　·　[32 段分镜](docs/shot-list.md)**
 
 ![飞越同济，风从四平路来。四平路校门、樱花大道、西南一楼、三好坞、国立柱、大礼堂和图书馆。](assets/covers/JB-SW-4x3.jpg)
 
@@ -8,14 +8,15 @@
 >
 > 这一次，带你从熟悉的校门出发，沿着记忆里的路，再走一遍青春。献给所有曾在四平路 1239 号追逐梦想的人。
 
-《飞越同济》是一部以同济大学四平路校区为背景的三维飞行短片。V50 片长 **02:10.100**，每秒 60 帧，共 7,806 帧。影片和模型分开提供，发布文件请查看 [Releases](https://github.com/qihuanweilanhai/Flyover-Tongji/releases)。
+《飞越同济》是一部以同济大学四平路校区为背景的三维飞行短片。V50 片长 **02:10.100**，每秒 60 帧，共 7,806 帧。[视频发布页](https://github.com/qihuanweilanhai/Flyover-Tongji/releases/tag/video-v50)和[模型发布页](https://github.com/qihuanweilanhai/Flyover-Tongji/releases/tag/v50-models)均可单独访问。
 
-## 选一个下载
+## 下载视频和模型
 
-初次使用 Blender，建议只下载第一项。大文件放在 Release 页的 **Assets** 下。GitHub 自动打包的 **Source code** 只包含本仓库里的小文件。
+只看视频，点下表第一项即可，无需安装 Blender。想打开校园模型，下载第二项并解压。GitHub 自动打包的 **Source code** 只包含本仓库里的小文件。
 
 | 下载 | 适合谁 | 包含什么 |
 | --- | --- | --- |
+| [《飞越同济》V50 · 4K60 原片](https://github.com/qihuanweilanhai/Flyover-Tongji/releases/download/video-v50/Tongji-V50-4K60.1.mp4) | 想保存或观看完整视频 | MP4 · 3840 × 2160 · 60 帧/秒 · 约 2.09 GB |
 | [Blender 校园与局部模型](https://github.com/qihuanweilanhai/Flyover-Tongji/releases/download/v50-models/Tongji-Campus-Blender.zip) | 想直接打开、看场景或调整机位 | 一个含三个场景的 .blend、查看说明和素材来源 |
 | [V50 局部模型](https://github.com/qihuanweilanhai/Flyover-Tongji/releases/download/v50-models/Tongji-V50-Local-Meshes.zip) | 想单独导入通道、前庭和树木 | 两个 GLB，原始 NPY 几何缓存和分组索引 |
 | [校园基础模型与材质源码](https://github.com/qihuanweilanhai/Flyover-Tongji/releases/download/v50-models/Tongji-Base-V42-Source.zip) | 想研究建模、着色与镜头 | V42 基础网格、相机、材质、贴图及部分 V43–V45 修订 |
