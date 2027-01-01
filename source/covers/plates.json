@@ -1,0 +1,163 @@
+{
+  "edition": "JB-SW",
+  "fps": 60,
+  "frame_origin": 0,
+  "source_size": [
+    3840,
+    2160
+  ],
+  "source_spp": 4,
+  "fields": "Frames refer to model lighting and animation time except for film_frame. Azimuth starts at +Y toward +X, pitch is positive upward. Horizontal FOV in degrees. Do not choose unverified candidates automatically.",
+  "plates": [
+    {
+      "place": "上左",
+      "stem": "avenue44",
+      "kind": "model_with_markings",
+      "profile": "campus",
+      "frame": null,
+      "unverified_candidates": [
+        {
+          "name": "spring-a",
+          "frame": 4778,
+          "xyz": [
+            -263.7,
+            428.75,
+            1.56
+          ],
+          "az_deg": -90,
+          "pitch_deg": 6.6,
+          "hfov_deg": 85,
+          "roll": 0
+        },
+        {
+          "name": "spring-b",
+          "frame": 4712,
+          "xyz": [
+            -201.0,
+            427.67,
+            1.71
+          ],
+          "az_deg": -88.11,
+          "pitch_deg": 6.4,
+          "hfov_deg": 81,
+          "roll": 0
+        },
+        {
+          "name": "spring-c",
+          "frame": 4581,
+          "xyz": [
+            -146.0,
+            425.914,
+            1.65
+          ],
+          "az_deg": -88.11,
+          "pitch_deg": 7,
+          "hfov_deg": 84,
+          "roll": 0
+        }
+      ]
+    },
+    {
+      "place": "上中",
+      "stem": "central",
+      "kind": "model",
+      "profile": "gate",
+      "frame": 181,
+      "xyz": [
+        0,
+        -108,
+        23
+      ],
+      "az_deg": 0,
+      "pitch_deg": -2.5,
+      "hfov_deg": 42.3,
+      "roll": 0
+    },
+    {
+      "place": "上右",
+      "stem": "school2",
+      "kind": "model",
+      "profile": "campus",
+      "frame": 6206,
+      "xyz": [
+        -137.41,
+        602.6,
+        7.9
+      ],
+      "az_deg": 1.833,
+      "pitch_deg": 0,
+      "hfov_deg": 83,
+      "roll": 0
+    },
+    {
+      "place": "中央大图",
+      "stem": "axis",
+      "kind": "model",
+      "profile": "gate",
+      "frame": 136,
+      "xyz": [
+        0,
+        -84,
+        44
+      ],
+      "az_deg": 0,
+      "pitch_deg": -17,
+      "hfov_deg": 51,
+      "roll": 0
+    },
+    {
+      "place": "下左",
+      "stem": "jade",
+      "kind": "model",
+      "profile": "campus",
+      "frame": 2413,
+      "xyz": [
+        175.69,
+        410.5,
+        5.9
+      ],
+      "az_deg": -37.4,
+      "pitch_deg": -4.4,
+      "hfov_deg": 79,
+      "roll": 0
+    },
+    {
+      "place": "下中左",
+      "stem": "v626",
+      "kind": "film_frame",
+      "frame": 626
+    },
+    {
+      "place": "下中右",
+      "stem": "hall",
+      "kind": "model",
+      "profile": "campus",
+      "frame": 3612,
+      "xyz": [
+        22,
+        540.4,
+        6.5
+      ],
+      "az_deg": 0,
+      "pitch_deg": 1.9,
+      "hfov_deg": 84,
+      "roll": 0
+    },
+    {
+      "place": "下右",
+      "stem": "lights",
+      "kind": "model",
+      "profile": "campus",
+      "frame": 879,
+      "xyz": [
+        0,
+        158,
+        4.4
+      ],
+      "az_deg": 0,
+      "pitch_deg": 19,
+      "hfov_deg": 91,
+      "roll": 0
+    }
+  ]
+}
