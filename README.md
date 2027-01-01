@@ -1,34 +1,44 @@
-# 飞越同济
+# 飞越同济 · 风从四平路来
 
-沿着四平路校门后的梧桐大道，从初雪中的国立柱飞到东区图书馆，再把视线交给陆家嘴。
+**[下载模型](https://github.com/qihuanweilanhai/Flyover-Tongji/releases/tag/v50-models)　·　[横版封面](assets/covers/JB-SW-4x3.jpg?raw=true)　·　[竖版封面](assets/covers/JB-SW-3x4.jpg?raw=true)　·　[32 段分镜](docs/shot-list.md)**
 
-**V50 制作资料**　16:9 横版 · 60 帧/秒 · 7,806 帧 · 02:10.100
+![飞越同济，风从四平路来。四平路校门、樱花大道、西南一楼、三好坞、国立柱、大礼堂和图书馆。](assets/covers/JB-SW-4x3.jpg)
 
-[32 段分镜与运镜](docs/shot-list.md) · [章节时间码](assets/V50-chapters.ffmetadata) · [第三方来源](docs/third-party.md)
+> 如果青春可以重新渲染
+>
+> 这一次，带你从熟悉的校门出发，沿着记忆里的路，再走一遍青春。献给所有曾在四平路 1239 号追逐梦想的人。
 
-## 选择素材
+《飞越同济》是一部以同济大学四平路校区为背景的三维飞行短片。V50 片长 **02:10.100**，每秒 60 帧，共 7,806 帧。影片和模型分开提供，发布文件请查看 [Releases](https://github.com/qihuanweilanhai/Flyover-Tongji/releases)。
 
-| 用途 | 文件或目录 | 内容与边界 |
+## 选一个下载
+
+初次使用 Blender，建议只下载第一项。大文件放在 Release 页的 **Assets** 下。GitHub 自动打包的 **Source code** 只包含本仓库里的小文件。
+
+| 下载 | 适合谁 | 包含什么 |
 | --- | --- | --- |
-| 查看基础校园 | `Tongji-Base-V42.blend` | Blender 4.5.4 验证过的编辑副本。474 个网格、21 张内嵌贴图、32 个标记。无独立音轨，材质近似原渲染器。 |
-| 研究场景组织 | `Tongji-Base-V42-Source.zip` | 共享基础几何、材质代码、贴图、相机、部分 V43 至 V45 修订。包含模型格式说明和第三方许可。 |
-| 查看后续建模 | `Tongji-V50-Local-Meshes.zip` | 单独生成的下沉通道、桥梁馆和风工程馆局部网格。需配合场景筛选才能合入旧版本。 |
-| 拆分镜头 | [camera42.npz](assets/camera/camera42.npz) | 沿用的每帧基础相机。含位置、右轴、上轴、前向轴、水平视场角和原数据精度标记。 |
-| 研究后期 | [灯旗](source/banner/) · [人文学院前庭](source/alley/) · [风工程馆](source/wind/) | 分段几何、纹理、原机位的可见性判断及着色片段。依赖旧工程的原始几何顺序和帧缓存。 |
-| 封面制版 | [JB-SW](source/covers/) | 《四平八景》西南一楼版的题字、机位和横竖排版。底图不齐，樱花大道的最终机位尚待确认。 |
+| [Blender 校园与局部模型](https://github.com/qihuanweilanhai/Flyover-Tongji/releases/download/v50-models/Tongji-Campus-Blender.zip) | 想直接打开、看场景或调整机位 | 一个含三个场景的 .blend、查看说明和素材来源 |
+| [V50 局部模型](https://github.com/qihuanweilanhai/Flyover-Tongji/releases/download/v50-models/Tongji-V50-Local-Meshes.zip) | 想单独导入通道、前庭和树木 | 两个 GLB，原始 NPY 几何缓存和分组索引 |
+| [校园基础模型与材质源码](https://github.com/qihuanweilanhai/Flyover-Tongji/releases/download/v50-models/Tongji-Base-V42-Source.zip) | 想研究建模、着色与镜头 | V42 基础网格、相机、材质、贴图及部分 V43–V45 修订 |
+| [JB-SW 横版](assets/covers/JB-SW-4x3.jpg?raw=true) · [JB-SW 竖版](assets/covers/JB-SW-3x4.jpg?raw=true) | 想下载封面 | 《四平八景》西南一楼版，1824 × 1368 和 1368 × 1824 |
 
-大文件与 Git 源码分开提供。此目录收录可核实的制作资料，尚缺 V50 的部分合成输入以及 JB-SW 两张最终 JPG，无法一键重现成片。章节表沿用归档的 V50 时间码，已和基础工程的 32 项元数据逐一核对。镜头建议与实测时码在分镜表中分别标示。
+## 用 Blender 查看
 
-## 坐标与版本
+解压后用 Blender 4.5 LTS 打开 `Tongji-V42-Campus-and-V50-Details.blend`。主场景有 1,016 万个三角形，第一次打开需要一点时间。保持自动脚本执行关闭即可。点击右上角的场景选择器，可以切换三个场景。
 
-首帧编号为 0，第 `k` 帧的显示时刻为 `k / 60` 秒。相机数组的长度均为 7,806，水平视场角用度表示。FFmetadata 的单位是毫秒，章节的结束时间与下一章的开始时间相接。
+- **飞越同济 · V42 / Cycles** 是校园基础模型，包含 7,806 帧相机轨迹和 32 个时间标记。按小键盘 0 或选「视图 → 摄像机 → 活动摄像机」查看取景。
+- **V50 局部 01** 保留人文学院立面、圆厅、下沉通道、出口花池和通往土木楼的人行空间。
+- **V50 局部 02** 保留桥梁馆与风工程馆前庭、封墙、窗格、枇杷、水杉、车辆和自行车。
 
-- V42 的原始几何文件、场景构建后的世界数组和导入 Blender 后按材质重组的网格采用不同的三角形顺序。不要在这三者之间直接套用面索引。
-- 第 5,166 帧对应人文学院圆楼与中德学院之间的下沉通道出口。第 5,658 帧可用来核对风工程馆墙角、密植枇杷和较高的树冠。
-- 局部网格来自恢复的建模源码。与原片逐帧比对前，不能据此认定最终光照、遮挡和画面完全一致。各目录中的说明列出输入要求及已知限制。
+| 人文学院与下沉通道 | 风工程馆与桥梁馆前庭 |
+| --- | --- |
+| ![人文学院模型](docs/models/alley.png) | ![风工程馆模型](docs/models/wind.png) |
 
-## 来源与使用
+局部模型在原片中通过分段渲染和遮挡合成加入。这里将它们单独放置，避免和早期墙体、树木重叠。两张图展示实际模型范围。模型只重建了镜头需要的部分，因此局部场景中能看到留空的道路、墙体背面或场地边界。
 
-校园场景为艺术化三维重建，部分距离、高度、植物与材质按画面估计。地图数据 © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright)，部分环境素材来自 [Poly Haven](https://polyhaven.com/license)。详见[第三方说明](docs/third-party.md)及素材包内的许可文件。
+**版本说明**　这是可编辑的基础校园与两处 V50 局部重建。原片使用专用渲染器和逐帧合成。Blender 版的树叶、玻璃、光照和调色会有差异。发布包未包含完整后期缓存和独立配乐，不能直接复现整部 V50 成片。
 
-本项目为独立创作。校名、标志、字体、音乐及其他第三方内容的权利归各自权利人。素材中不提供独立配乐或现场参考视频。涉及二次发布或商用的授权请向相应权利人确认。
+## 延伸资料
+
+[章节时间码](assets/V50-chapters.ffmetadata)　·　[基础相机轨迹](assets/camera/camera42.npz)　·　[制作源码索引](source/)　·　[封面排版与机位](source/covers/)　·　[第三方来源](docs/third-party.md)
+
+场景为艺术化三维重建，尺寸和位置仅供创作参考。地图数据 © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright)，部分环境素材来自 [Poly Haven](https://polyhaven.com/license)。本项目为独立创作，校名、校徽、商标、字体、音乐等权利归各自权利人。再次发布或用于商业项目时，请先核实相关授权。
